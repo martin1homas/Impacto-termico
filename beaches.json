@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:40:03Z",
+  "updated": "2026-12-19T22:53:20Z",
   "beaches": [
     {
       "id": "MVD:lifeguardstation:1",
@@ -286,7 +286,7 @@
       "healthFlag": "true",
       "healthFlagCause": 9,
       "healthFlagCauseDesc": "Lluvias",
-      "safetyFlag": "green",
+      "safetyFlag": "yellow",
       "linkComoIr": null
     },
     {
@@ -304,7 +304,7 @@
       "healthFlag": "true",
       "healthFlagCause": 9,
       "healthFlagCauseDesc": "Lluvias",
-      "safetyFlag": "green",
+      "safetyFlag": "yellow",
       "linkComoIr": null
     },
     {
@@ -322,7 +322,7 @@
       "healthFlag": "true",
       "healthFlagCause": 9,
       "healthFlagCauseDesc": "Lluvias",
-      "safetyFlag": "green",
+      "safetyFlag": "yellow",
       "linkComoIr": null
     },
     {
