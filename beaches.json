@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:45:06Z",
+  "updated": "2026-12-19T19:40:03Z",
   "beaches": [
     {
       "id": "MVD:lifeguardstation:1",
@@ -34,7 +34,7 @@
       "healthFlag": "true",
       "healthFlagCause": 9,
       "healthFlagCauseDesc": "Lluvias",
-      "safetyFlag": "green",
+      "safetyFlag": "yellow",
       "linkComoIr": null
     },
     {
@@ -52,7 +52,7 @@
       "healthFlag": "true",
       "healthFlagCause": 9,
       "healthFlagCauseDesc": "Lluvias",
-      "safetyFlag": "green",
+      "safetyFlag": "yellow",
       "linkComoIr": null
     },
     {
@@ -232,7 +232,7 @@
       "healthFlag": "true",
       "healthFlagCause": 9,
       "healthFlagCauseDesc": "Lluvias",
-      "safetyFlag": "green",
+      "safetyFlag": "yellow",
       "linkComoIr": null
     },
     {
@@ -268,7 +268,7 @@
       "healthFlag": "true",
       "healthFlagCause": 9,
       "healthFlagCauseDesc": "Lluvias",
-      "safetyFlag": "green",
+      "safetyFlag": "yellow",
       "linkComoIr": null
     },
     {
@@ -340,7 +340,7 @@
       "healthFlag": "true",
       "healthFlagCause": 9,
       "healthFlagCauseDesc": "Lluvias",
-      "safetyFlag": "green",
+      "safetyFlag": "yellow",
       "linkComoIr": null
     },
     {
@@ -358,7 +358,7 @@
       "healthFlag": "true",
       "healthFlagCause": 9,
       "healthFlagCauseDesc": "Lluvias",
-      "safetyFlag": "green",
+      "safetyFlag": "yellow",
       "linkComoIr": null
     },
     {
@@ -394,7 +394,7 @@
       "healthFlag": "true",
       "healthFlagCause": 9,
       "healthFlagCauseDesc": "Lluvias",
-      "safetyFlag": "green",
+      "safetyFlag": "yellow",
       "linkComoIr": null
     },
     {
