@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:26:16Z",
+  "updated": "2026-12-29T22:38:14Z",
   "beaches": [
     {
       "id": "MVD:lifeguardstation:1",
@@ -67,9 +67,9 @@
         ]
       },
       "beach": "ramirez",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -121,9 +121,9 @@
         ]
       },
       "beach": "delnacional",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -157,9 +157,9 @@
         ]
       },
       "beach": "pajasblancas",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -176,8 +176,8 @@
       },
       "beach": "lacolorada",
       "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlagCause": 1,
+      "healthFlagCauseDesc": "Cianobacterias",
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -211,9 +211,9 @@
         ]
       },
       "beach": "buceo",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -229,9 +229,9 @@
         ]
       },
       "beach": "buceo",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -247,9 +247,9 @@
         ]
       },
       "beach": "buceo",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -265,9 +265,9 @@
         ]
       },
       "beach": "malvin",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -283,9 +283,9 @@
         ]
       },
       "beach": "malvin",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -301,9 +301,9 @@
         ]
       },
       "beach": "malvin",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -319,9 +319,9 @@
         ]
       },
       "beach": "brava",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -373,9 +373,9 @@
         ]
       },
       "beach": "delosingleses",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -391,9 +391,9 @@
         ]
       },
       "beach": "verde",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -409,9 +409,9 @@
         ]
       },
       "beach": "verde",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -499,9 +499,9 @@
         ]
       },
       "beach": "santacatalina",
-      "healthFlag": "true",
-      "healthFlagCause": 7,
-      "healthFlagCauseDesc": "Enterococos",
+      "healthFlag": null,
+      "healthFlagCause": null,
+      "healthFlagCauseDesc": null,
       "safetyFlag": "green",
       "linkComoIr": null
     },
@@ -553,9 +553,9 @@
         ]
       },
       "beach": "loscilindros",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
+      "healthFlag": "true",
+      "healthFlagCause": 1,
+      "healthFlagCauseDesc": "Cianobacterias",
       "safetyFlag": "green",
       "linkComoIr": null
     },
