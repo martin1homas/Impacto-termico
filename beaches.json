@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:03:26Z",
+  "updated": "2026-12-29T00:53:04Z",
   "beaches": [
     {
       "id": "MVD:lifeguardstation:1",
@@ -16,7 +16,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -34,7 +34,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -52,7 +52,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -67,10 +67,10 @@
         ]
       },
       "beach": "ramirez",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -88,7 +88,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -106,7 +106,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -121,10 +121,10 @@
         ]
       },
       "beach": "delnacional",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -142,7 +142,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -157,10 +157,10 @@
         ]
       },
       "beach": "pajasblancas",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -175,10 +175,10 @@
         ]
       },
       "beach": "lacolorada",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -196,7 +196,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -211,10 +211,10 @@
         ]
       },
       "beach": "buceo",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -229,10 +229,10 @@
         ]
       },
       "beach": "buceo",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -247,10 +247,10 @@
         ]
       },
       "beach": "buceo",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -265,10 +265,10 @@
         ]
       },
       "beach": "malvin",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -283,10 +283,10 @@
         ]
       },
       "beach": "malvin",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -301,10 +301,10 @@
         ]
       },
       "beach": "malvin",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -319,10 +319,10 @@
         ]
       },
       "beach": "brava",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -340,7 +340,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -358,7 +358,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -373,10 +373,10 @@
         ]
       },
       "beach": "delosingleses",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -391,10 +391,10 @@
         ]
       },
       "beach": "verde",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -409,10 +409,10 @@
         ]
       },
       "beach": "verde",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -430,7 +430,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -448,7 +448,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -466,7 +466,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -484,7 +484,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -499,10 +499,10 @@
         ]
       },
       "beach": "santacatalina",
-      "healthFlag": null,
-      "healthFlagCause": null,
-      "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "healthFlag": "true",
+      "healthFlagCause": 7,
+      "healthFlagCauseDesc": "Enterococos",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -520,7 +520,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -538,7 +538,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -556,7 +556,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     },
     {
@@ -574,7 +574,7 @@
       "healthFlag": null,
       "healthFlagCause": null,
       "healthFlagCauseDesc": null,
-      "safetyFlag": "green",
+      "safetyFlag": null,
       "linkComoIr": null
     }
   ]
